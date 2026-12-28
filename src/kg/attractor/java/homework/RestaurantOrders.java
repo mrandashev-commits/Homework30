@@ -3,7 +3,7 @@ package kg.attractor.java.homework;
 import kg.attractor.java.homework.domain.Item;
 import java.util.Map;
 
-
+import java.util.Set;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.TreeSet;
@@ -135,6 +135,18 @@ public class RestaurantOrders {
                 .collect(Collectors.groupingBy(
                         Item::getName,
                         Collectors.summingInt(Item::getAmount)
+                ));
+    }
+
+
+    public Map<String, Set<String>> getUniqueItemsByCustomer() {
+        return orders.stream()
+                .collect(Collectors.groupingBy(
+                        o -> o.getCustomer().getFullName(),
+                        Collectors.flatMapping(
+                                o -> o.getItems().stream().map(Item::getName),
+                                Collectors.toSet()
+                        )
                 ));
     }
 

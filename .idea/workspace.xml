@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="87f9cae6-0392-41a2-bdb2-f6fc0c51e087" name="Default Changelist" comment="">
+    <list default="true" id="87f9cae6-0392-41a2-bdb2-f6fc0c51e087" name="Default Changelist" comment="add customer and item grouping methods">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson30.iml" beforeDir="false" afterPath="$PROJECT_DIR$/lesson30.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/kg/attractor/java/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/kg/attractor/java/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/kg/attractor/java/homework/RestaurantOrders.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/kg/attractor/java/homework/RestaurantOrders.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/kg/attractor/java/homework/domain/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/kg/attractor/java/homework/domain/Order.java" afterDir="false" />
     </list>
@@ -43,6 +47,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Main.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "WebServerToolWindowFactoryState": "false",
@@ -53,7 +58,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
+    "project.structure.proportion": "0.16601562",
     "project.structure.side.proportion": "0.2",
     "vue.rearranger.settings.migration": "true"
   }
@@ -78,9 +83,10 @@
       </method>
     </configuration>
     <configuration name="Main" type="Application" factoryName="Application" temporary="true">
-      <option name="MAIN_CLASS_NAME" value="kz.attractor.java.Main" />
-      <module name="lesson31" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <option name="ALTERNATIVE_JRE_PATH" value="ms-21" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="kg.attractor.java.Main" />
+      <module name="lesson30" />
       <RunnerSettings RunnerId="Run" />
       <ConfigurationWrapper RunnerId="Run" />
       <method v="2">
@@ -128,6 +134,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="done first part of stream homework" />
-    <option name="LAST_COMMIT_MESSAGE" value="done first part of stream homework" />
+    <MESSAGE value="add customer and item grouping methods" />
+    <option name="LAST_COMMIT_MESSAGE" value="add customer and item grouping methods" />
   </component>
 </project>

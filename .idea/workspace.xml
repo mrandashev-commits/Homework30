@@ -1,55 +1,202 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="c09cc925-bdb3-4d2f-a7cd-5ec485adb93d" name="Changes" comment="" />
+    <list default="true" id="87f9cae6-0392-41a2-bdb2-f6fc0c51e087" name="Default Changelist" comment="done first part of stream homework">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/description.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jpa-buddy.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/gson_2_8_5.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/gson_2_8_51.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/project-template.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/1/9/19775739e1bd6653be2cb1e4b904ab3cdb15a984" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/3/0/30d438467ea0d70ca01009efaef0e95859902454" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/3/b/3bbc949ddcf7e18989cad8febf20f5fb9cc578f6" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/6/6/66a85b82c8e4c30aa1578e609a14f89e90e1d5e6" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/7/2/72a39266a5c85a84dfb4c4821fa9d3f00c99fc0b" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/8/f/8f8904778843280843b4db6b6ea2da95b3b6ce67" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/9/4/94835b197c155eb2f158590ffe50087d8a37e4e7" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/9/5/95de76aba49fceb04c4498fc48dafabb7fc2dabf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/9/6/9684611f3dabe4c38eb6cf7d98cf3e5b9c2d5669" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/a/5/a585557f7ea9f42e67cfd01aec073f91d0c24bb3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/a/f/af5b147483f4ca2b73ccba77eb86e46def920e52" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/b/d/bdd8f7c0443207d9c5005f2df08534f93acaa7e0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/d/5/d5e2e0556f90ce29efcbb1b7f93e552aeb405af9" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/d/6/d68966cc24dff3cf4592e31d73785e0d5e1908c7" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/e/2/e25f4e4916550564e3daffef4b7ba8cf21a5b301" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/e/8/e80d680bf9f181fad366e8056504958f85941ed2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/e/9/e929d27c33a52d092d83895464f5467007134911" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/f/5/f544f3b630e55c77d920f9734ead735d21eb5156" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/index.pb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/1/9/19775739e1bd6653be2cb1e4b904ab3cdb15a984" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/3/0/30d438467ea0d70ca01009efaef0e95859902454" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/3/b/3bbc949ddcf7e18989cad8febf20f5fb9cc578f6" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/6/6/66a85b82c8e4c30aa1578e609a14f89e90e1d5e6" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/7/2/72a39266a5c85a84dfb4c4821fa9d3f00c99fc0b" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/8/f/8f8904778843280843b4db6b6ea2da95b3b6ce67" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/9/4/94835b197c155eb2f158590ffe50087d8a37e4e7" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/9/5/95de76aba49fceb04c4498fc48dafabb7fc2dabf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/9/6/9684611f3dabe4c38eb6cf7d98cf3e5b9c2d5669" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/a/5/a585557f7ea9f42e67cfd01aec073f91d0c24bb3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/a/f/af5b147483f4ca2b73ccba77eb86e46def920e52" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/b/d/bdd8f7c0443207d9c5005f2df08534f93acaa7e0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/d/5/d5e2e0556f90ce29efcbb1b7f93e552aeb405af9" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/d/6/d68966cc24dff3cf4592e31d73785e0d5e1908c7" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/e/2/e25f4e4916550564e3daffef4b7ba8cf21a5b301" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/e/8/e80d680bf9f181fad366e8056504958f85941ed2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/e/9/e929d27c33a52d092d83895464f5467007134911" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/f/5/f544f3b630e55c77d920f9734ead735d21eb5156" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/index.pb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/movies.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/orders_100.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/orders_1000.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/orders_10_000.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/list-domains" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/list-foods" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/list-nomen" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/orders1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lesson30.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/homework/RestaurantOrders.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/homework/domain/Customer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/homework/domain/Item.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/homework/domain/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/homework/util/GenerateOrders.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/homework/util/NotImplementedException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/lesson/MovieCollection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/lesson/domain/Actor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/lesson/domain/Movie.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/lesson/domain/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kg/attractor/java/lesson/util/ListTraverse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vendor/gson-2.8.5.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "mrandashev-commits"
+  }
 }]]></component>
-  <component name="ProjectId" id="3O6k5eTPkYJ1SuAl4QXGMC7Jyhf" />
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/mrandashev-commits/Homework30.git",
+    "accountId": "e7d48371-085c-4195-aa78-14a003082ed3"
+  }
+}]]></component>
+  <component name="ProjectId" id="1R0Z9aDZYgsxsiS1j1NWebMaq1I" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "WebServerToolWindowFactoryState": "false",
     "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "onboarding.tips.debug.path": "C:/Users/user/Desktop/java_32/Homework30/src/Main.java"
+    "last_opened_file_path": "D:/!_Java/New_material/Java/Месяц 4 - Advanced Java/30 - Конвейерная обработка данных. Stream-API/lesson30",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="SharedIndexes">
-    <attachedChunks>
-      <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
-      </set>
-    </attachedChunks>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/kz/attractor/java" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="ListTraverse" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="kz.attractor.java.lesson.util.ListTraverse" />
+      <module name="lesson31" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="kz.attractor.java.lesson.util.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true">
+      <option name="MAIN_CLASS_NAME" value="kz.attractor.java.Main" />
+      <module name="lesson31" />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <RunnerSettings RunnerId="Run" />
+      <ConfigurationWrapper RunnerId="Run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="lesson31" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="lesson31" />
+      <option name="filePath" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.ListTraverse" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration />
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="c09cc925-bdb3-4d2f-a7cd-5ec485adb93d" name="Changes" comment="" />
-      <created>1798471228509</created>
+      <changelist id="87f9cae6-0392-41a2-bdb2-f6fc0c51e087" name="Default Changelist" comment="" />
+      <created>1568805822594</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1798471228509</updated>
+      <updated>1568805822594</updated>
+      <workItem from="1682076630086" duration="467000" />
+      <workItem from="1682077151438" duration="82000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="done first part of stream homework" />
+    <option name="LAST_COMMIT_MESSAGE" value="done first part of stream homework" />
   </component>
 </project>

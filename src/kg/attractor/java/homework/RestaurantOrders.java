@@ -1,5 +1,9 @@
 package kg.attractor.java.homework;
 
+import kg.attractor.java.homework.domain.Item;
+import java.util.Map;
+
+
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.TreeSet;
@@ -97,6 +101,42 @@ public class RestaurantOrders {
         return new ArrayList<>(emails);
     }
 
+
+    public Map<String, List<Order>> getOrdersByCustomer() {
+        return orders.stream()
+                .collect(Collectors.groupingBy(o -> o.getCustomer().getFullName()));
+    }
+
+    public Map<String, Double> getTotalSpentByCustomer() {
+        return orders.stream()
+                .collect(Collectors.groupingBy(
+                        o -> o.getCustomer().getFullName(),
+                        Collectors.summingDouble(Order::getTotal)
+                ));
+    }
+
+    public String getTopSpendingCustomer() {
+        return getTotalSpentByCustomer().entrySet().stream()
+                .max(Map.Entry.comparingByValue())
+                .map(Map.Entry::getKey)
+                .orElse(null);
+    }
+
+    public String getLowestSpendingCustomer() {
+        return getTotalSpentByCustomer().entrySet().stream()
+                .min(Map.Entry.comparingByValue())
+                .map(Map.Entry::getKey)
+                .orElse(null);
+    }
+
+    public Map<String, Integer> getTotalSoldItemsCount() {
+        return orders.stream()
+                .flatMap(o -> o.getItems().stream())
+                .collect(Collectors.groupingBy(
+                        Item::getName,
+                        Collectors.summingInt(Item::getAmount)
+                ));
+    }
 
     // Наполните этот класс решением домашнего задания.
     // Вам необходимо создать все необходимые методы
